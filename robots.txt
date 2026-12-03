@@ -1,0 +1,3 @@
+# Náhled nového webu Zentai.cz – neindexovat. Ostrý web: https://www.zentai.cz
+User-agent: *
+Disallow: /
